@@ -1,0 +1,19 @@
+{
+  "name": "github-pr-reviewer-mcp",
+  "version": "1.0.0",
+  "description": "GitHub PR Review yapan MCP sunucusu",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
